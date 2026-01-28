@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="index.css">
+    <title>Guess Number</title>
+</head>
+<body>
+    <header>
+        <h1>Guess Number</h1>
+        <h2>Let's have a game with computer</h2>
+        <hr>
+    </header>
+    <p>Computer will choose a number bitween 1 to 1024 and you must find it in 10 guesses.</p>
+    <div>
+        <label for="number">Enter your guess</label>
+        <input id="number" type="number" required min="1" max="1024" autofocus>
+        <input type="button" onclick="check()" value="Check">
+        <span id="state"></span>
+    </div>
+    <footer>
+        <hr>
+        <label for="footer">Powered By Amir Ghafouripour</label>
+    </footer>
+    <script src="index.js"></script>
+</body>
+</html>
